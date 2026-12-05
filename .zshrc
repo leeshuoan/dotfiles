@@ -5,7 +5,7 @@ if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]
   source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
 fi
 
-export PATH="/opt/homebrew/opt/openjdk@11/bin:$PATH"
+export PATH="$HOME/.local/bin:/opt/homebrew/opt/openjdk@11/bin:$PATH"
 export AIRFLOW_HOME=~/apache-airflow/airflow
 source /opt/homebrew/share/powerlevel10k/powerlevel10k.zsh-theme
 
@@ -14,15 +14,15 @@ source /opt/homebrew/share/powerlevel10k/powerlevel10k.zsh-theme
 
 HISTFILE=$HOME/.zhistory
 SAVEHIST=1000
-HISTsIZE=999
+HISTSIZE=1000
 setopt share_history
-setopt hist_expire_dups_first
 setopt hist_expire_dups_first
 setopt hist_verify
 
 bindkey "^[[A" history-search-backward
 bindkey "^[[B" history-search-forward
 bindkey '^I' autosuggest-accept
+bindkey -s ^f "tmux-sessionizer\n"
 
 source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
