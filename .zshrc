@@ -21,7 +21,7 @@ setopt hist_verify
 
 bindkey "^[[A" history-search-backward
 bindkey "^[[B" history-search-forward
-bindkey '^I' autosuggest-accept
+bindkey '^y' autosuggest-accept
 bindkey -s ^f "tmux-sessionizer\n"
 
 source /opt/homebrew/share/zsh-autosuggestions/zsh-autosuggestions.zsh
