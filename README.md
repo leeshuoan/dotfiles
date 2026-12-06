@@ -17,6 +17,7 @@ git clone https://github.com/leeshuoan/dotfiles.git ~/dotfiles
 
 | Source | Target |
 | --- | --- |
+| `.tmux.conf` | `~/.tmux.conf` |
 | `.zshrc` | `~/.zshrc` |
 | `alacritty` | `~/.config/alacritty` |
 | `nvim` | `~/.config/nvim` |

@@ -23,6 +23,7 @@ link() {
   echo "linked: $dst -> $src"
 }
 
+link "$DOTFILES_DIR/.tmux.conf"               "$HOME/.tmux.conf"
 link "$DOTFILES_DIR/.zshrc"                   "$HOME/.zshrc"
 link "$DOTFILES_DIR/alacritty"                "$HOME/.config/alacritty"
 link "$DOTFILES_DIR/nvim"                     "$HOME/.config/nvim"
